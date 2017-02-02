@@ -79,7 +79,7 @@ Answer: Georgia and Alabama
 <td>10</td>
 <td>9.2</td>
 <td>不明</td>
-<td>E2は修正済み</td>
+<td>E2はプログラムを修正済み</td>
 </tr>
 <tr>
 </tr>
