@@ -40,7 +40,7 @@ Answer: Georgia and Alabama
 <tr>
 <th>システムの受験年</th>
 <th>予備校</th>
-<th>問題</th>
+<th>問題（システムが受験した時系列順）</th>
 <th>満点</th>
 <th>システムの得点</th>
 <th>人間の受験生の平均点</th>
