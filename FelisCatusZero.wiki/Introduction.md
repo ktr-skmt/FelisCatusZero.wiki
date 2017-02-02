@@ -40,7 +40,7 @@ Answer: Georgia and Alabama
 <tr>
 <th>システムの受験年</th>
 <th>予備校</th>
-<th>試験問題</th>
+<th>問題</th>
 <th>満点</th>
 <th>システムの得点</th>
 <th>人間の受験生の平均点</th>
@@ -50,7 +50,7 @@ Answer: Georgia and Alabama
 <tr>
 <td rowspan="2">2015</td>
 <td rowspan="2">駿台予備学校</td>
-<td>2013/2014 第２回東大入試実戦模試《世界史》</td>
+<td>2013/2014 第２回東大入試実戦模試《世界史》第一問</td>
 <td>28</td>
 <td>4</td>
 <td>7.3</td>
@@ -58,7 +58,7 @@ Answer: Georgia and Alabama
 <td>E1. データにラベルノイズがあったため、時間制約の抽出に失敗</td>
 </tr>
 <tr>
-<td>2015/2016 第１回東大入試実戦模試《世界史》</td>
+<td>2015/2016 第１回東大入試実戦模試《世界史》第一問</td>
 <td>26</td>
 <td>9</td>
 <td>4.3</td>
@@ -67,14 +67,14 @@ Answer: Georgia and Alabama
 </tr>
 <td rowspan="2">2016</td>
 <td rowspan="2">代々木ゼミナール</td>
-<td>2016年第2回代ゼミ東大入試プレ</td>
+<td>2016年第2回代ゼミ東大入試プレ世界史第一問</td>
 <td>20</td>
 <td>3</td>
 <td>4.6</td>
 <td>不明</td>
 <td>E2. プログラムを数行直すだけで3点落としていた</td>
 <tr>
-<td>2015年第2回代ゼミ東大入試プレ</td>
+<td>2015年第2回代ゼミ東大入試プレ世界史第一問</td>
 <td>20</td>
 <td>10</td>
 <td>9.2</td>
