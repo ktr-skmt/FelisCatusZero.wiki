@@ -3,7 +3,7 @@
 * [[Sample Essay Question]] 論述問題の例
 * [[Academic Conference and Project]] 学術会議
  - NTCIR QA Lab
- - 「ロボットは東大に入れるか」プロジェクト
+ - Todai Robot Project 「ロボットは東大に入れるか」プロジェクト
 * [[Newscast]] 報道
  - TV
  - Radio
