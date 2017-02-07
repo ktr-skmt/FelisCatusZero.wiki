@@ -18,13 +18,13 @@ UIMA Component | [intermediate point]
 [[Essay Writer|https://github.com/ktr-skmt/FelisCatusZero/blob/master/src/main/scala/uima/cc/EssayWriter.scala]] | w  
 [[Essay Evaluator|https://github.com/ktr-skmt/FelisCatusZero/blob/master/src/main/scala/uima/cc/EssayEvaluator.scala]] | e 
 
-Note that you have to run all process at first before running from an intermediate point except cr or qa.
+Note that you have to run whole pipeline at first before running from an intermediate point except cr or qa.
 
-For example, after you have already run all process, when you would like to do JCasGen and after that you want to run the processes from Essay Generator, you can run it as below.
+For example, after you have already run the whole pipeline, when you would like to do JCasGen and run the pipeline from Essay Generator, you can run it as below.
 ```bash
 sbt "run-main uima.cpe.CPERunner -doJCasGen -from eg"
 ```
-When you would like just to run the processes from Essay Generator to Essay Writer, you can run it as below.
+When you would like just to run the pipeline from Essay Generator to Essay Writer, you can run it as below.
 ```bash
 sbt "run-main uima.cpe.CPERunner -from eg -to w"
 ```
