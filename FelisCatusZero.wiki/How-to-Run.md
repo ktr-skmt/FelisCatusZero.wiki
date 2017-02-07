@@ -20,11 +20,11 @@ UIMA Component | [intermediate point]
 
 Note that you have to run whole pipeline at first before running from an intermediate point except cr or qa.
 
-For example, after you have already run the whole pipeline, when you would like to do JCasGen and run the pipeline from Essay Generator, you can run it as below.
+For example, after you have already run the whole pipeline, when you want to do JCasGen and run the pipeline from Essay Generator, you can run it as below.
 ```bash
 sbt "run-main uima.cpe.CPERunner -doJCasGen -from eg"
 ```
-When you would like just to run the pipeline from Essay Generator to Essay Writer, you can run it as below.
+When you want just to run the pipeline from Essay Generator to Essay Writer, you can run it as below.
 ```bash
 sbt "run-main uima.cpe.CPERunner -from eg -to w"
 ```
