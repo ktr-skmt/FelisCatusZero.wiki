@@ -24,7 +24,7 @@ For example, after you have already run the whole pipeline, when you want to do 
 ```bash
 sbt "run-main uima.cpe.CPERunner -doJCasGen -from eg"
 ```
-When you want just to run the pipeline from Essay Generator to Essay Writer, you can run it as below.
+When you want to run the pipeline from Essay Generator to Essay Writer, you can run it as below.
 ```bash
 sbt "run-main uima.cpe.CPERunner -from eg -to w"
 ```
