@@ -27,7 +27,7 @@ aaeDescriptor flow controller descriptor
 [[flowControllerDescriptor.xml|https://github.com/ktr-skmt/FelisCatusZero/blob/master/src/main/resources/desc/fc/flowControllerDescriptor.xml]]
 
 questionAnalyzerAAEDescriptor flow controller descriptor  
-[[essayGeneratorFlowControllerDescriptor.xml|https://github.com/ktr-skmt/FelisCatusZero/blob/master/src/main/resources/desc/fc/essayGeneratorFlowControllerDescriptor.xml]]
+[[questionAnalyzerFlowControllerDescriptor.xml|https://github.com/ktr-skmt/FelisCatusZero/blob/master/src/main/resources/desc/fc/questionAnalyzerFlowControllerDescriptor.xml]]
 
 informationRetrieverAAEDescriptor flow controller descriptor  
 [[informationRetrieverFlowControllerDescriptor.xml|https://github.com/ktr-skmt/FelisCatusZero/blob/master/src/main/resources/desc/fc/informationRetrieverFlowControllerDescriptor.xml]]
